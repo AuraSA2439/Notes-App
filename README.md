@@ -1,3 +1,3 @@
-# Belajar Fundamental Front-End Developer
+# Notes App
 
-Silakan lihat branch untuk melihat berkas atau source code yang diinginkan.
+A simple notes app for course submission
